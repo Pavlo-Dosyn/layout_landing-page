@@ -1,0 +1,412 @@
+<!doctype html>
+<html
+  lang="en"
+  class="page"
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Landing Page</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="icon"
+      href="/layout_landing-page/assets/page-logo-HexzM90Y.svg"
+      sizes="32x32"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="src/scripts/main.js"
+      defer
+    ></script>
+    <link rel="stylesheet" crossorigin href="/layout_landing-page/assets/index-BNWNHlP6.css">
+  </head>
+  <body class="page__body">
+    <header
+      class="header"
+      id="home"
+    >
+      <div class="container">
+        <div class="header__content">
+          <div class="top-bar">
+            <a
+              href="#"
+              class="top-bar__logo"
+            >
+              <img
+                src="data:image/png;base64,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"
+                alt="mybyke logo"
+              />
+            </a>
+
+            <div class="top-bar__icons">
+              <div class="top-bar__phone">
+                <a
+                  href="tel:+1234555555555"
+                  class="top-bar__phone-number"
+                >
+                  +1 234 5555-55-55
+                </a>
+                <a
+                  href="tel:+1234555555555"
+                  class="icon icon--phone"
+                  aria-label="Зателефонувати: +1 234 5555-55-55"
+                ></a>
+              </div>
+              <a
+                href="#menu"
+                class="icon icon--burger"
+              ></a>
+            </div>
+          </div>
+          <div class="header__bottom">
+            <h1 class="header__title">Take the Streets</h1>
+          </div>
+        </div>
+      </div>
+    </header>
+    <aside
+      class="page__menu menu"
+      id="menu"
+    >
+      <div class="menu__content">
+        <div class="top-bar menu__top">
+          <a href="#">
+            <img
+              src="data:image/png;base64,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"
+              alt="mybyke logo"
+              class="top-bar__logo"
+            />
+          </a>
+          <a
+            href="#"
+            class="icon icon--close"
+          ></a>
+        </div>
+        <div class="menu__bottom">
+          <nav class="nav menu__nav">
+            <ul class="nav__list">
+              <li class="nav__list-item">
+                <a
+                  href="#home"
+                  class="nav__list-link"
+                >
+                  Home
+                </a>
+              </li>
+              <li class="nav__list-item">
+                <a
+                  href="#about"
+                  class="nav__list-link"
+                >
+                  About Us
+                </a>
+              </li>
+              <li class="nav__list-item">
+                <a
+                  href="#compare-bikes"
+                  class="nav__list-link"
+                >
+                  Compare Bikes
+                </a>
+              </li>
+              <li class="nav__list-item">
+                <a
+                  href="#details"
+                  class="nav__list-link"
+                >
+                  Details
+                </a>
+              </li>
+              <li class="nav__list-item">
+                <a
+                  href="#contacts"
+                  class="nav__list-link"
+                >
+                  Contacts
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <a
+            href="tell:+1 234 5555-55-55"
+            class="menu__phone-number"
+          >
+            +1 234 5555-55-55
+          </a>
+          <a
+            href="#"
+            class="menu__link"
+          >
+            Book a test ride
+          </a>
+        </div>
+      </div>
+    </aside>
+  </body>
+  <main class="main">
+    <div class="container">
+      <div class="main__content">
+        <section
+          class="move-free"
+          id="about"
+        >
+          <h2 class="move-free__title">Move Free</h2>
+          <p class="move-free__info">
+            Shift your ride, not gears. Find the fastest way to move in the city
+            as the bike adapts intuitively to power the speed you need.
+          </p>
+        </section>
+        <section
+          class="compare-bikes"
+          id="compare-bikes"
+        >
+          <h2 class="section-title">Compare Bikes</h2>
+          <div class="compare-bikes__products">
+            <article class="product compare-bikes__product">
+              <img
+                src="/layout_landing-page/assets/bike-1-D7B-A2us.png"
+                alt="bike"
+                class="product__img"
+              />
+              <h3 class="product__title">Sporty 4</h3>
+              <p class="product__info">
+                The iconic frame brought to a new performance height as a
+                sporty, active ride.
+              </p>
+              <p class="product__price">$ 2 590</p>
+            </article>
+            <article class="product compare-bikes__product">
+              <img
+                src="/layout_landing-page/assets/bike-2-CpqU8at3.png"
+                alt="bike"
+                class="product__img"
+              />
+              <h3 class="product__title">Ride in town ST</h3>
+              <p class="product__info">
+                An open frame for an upright riding position as the most
+                comfortable ride in town.
+              </p>
+              <p class="product__price">$ 2 590</p>
+            </article>
+            <article class="product compare-bikes__product">
+              <img
+                src="/layout_landing-page/assets/bike-3-BERgx9VK.png"
+                alt="bike"
+                class="product__img"
+              />
+              <h3 class="product__title">Agile ride 3</h3>
+              <p class="product__info">
+                The lightweight frame that has earned its street tread as a
+                sleek, agile ride.
+              </p>
+              <p class="product__price">$ 2 090</p>
+            </article>
+          </div>
+        </section>
+        <section
+          class="details"
+          id="details"
+        >
+          <h2 class="details__title">The Details</h2>
+          <div class="details__wrapper">
+            <article class="detail">
+              <div class="detail__photos">
+                <a
+                  href="#"
+                  class="detail__link detail__link--wide"
+                >
+                  <img
+                    src="/layout_landing-page/assets/Image%20-%20wide-BZ56dazV.png"
+                    alt="photo"
+                    class="detail__photo"
+                  />
+                </a>
+                <a
+                  href="#"
+                  class="detail__link detail__link--square"
+                >
+                  <img
+                    src="/layout_landing-page/assets/image%208%20-square-CGcIOYA5.png"
+                    alt="photo"
+                    class="detail__photo"
+                  />
+                </a>
+              </div>
+              <h3 class="detail__title">Auto Unlock</h3>
+              <p class="detail__info">
+                The app senses when you're nearby to unlock automatically. GPS
+                tracking so you know where your bike is and can track it
+                anytime.
+              </p>
+            </article>
+
+            <article class="detail">
+              <div class="detail__photos">
+                <a
+                  href="#"
+                  class="detail__link detail__link--wide"
+                >
+                  <img
+                    src="/layout_landing-page/assets/image%209%20-wide-ClgCKNsH.png"
+                    alt="photo"
+                    class="detail__photo"
+                  />
+                </a>
+                <a
+                  href="#"
+                  class="detail__link detail__link--square"
+                >
+                  <img
+                    src="/layout_landing-page/assets/image%207%20-square-BpyVcOi0.png"
+                    alt="photo"
+                    class="detail__photo"
+                  />
+                </a>
+              </div>
+              <h3 class="detail__title">Range & Integrated lights</h3>
+              <p class="detail__info">
+                The removable battery has up to 70km battery autonomy and weighs
+                only 2.4 kg. Lights integrated into the frame give you always-on
+                visibility day and night.
+              </p>
+            </article>
+
+            <article class="detail">
+              <div class="detail__photos">
+                <a
+                  href="#"
+                  class="detail__link detail__link--square"
+                >
+                  <img
+                    src="/layout_landing-page/assets/image%2011%20-square-DNSfKs3L.png"
+                    alt="photo"
+                    class="detail__photo"
+                  />
+                </a>
+                <a
+                  href="#"
+                  class="detail__link detail__link--wide"
+                >
+                  <img
+                    src="/layout_landing-page/assets/image%2010%20-wide-BF4-x84u.png"
+                    alt="photo"
+                    class="detail__photo"
+                  />
+                </a>
+              </div>
+              <h3 class="detail__title">Hydraulic disc brakes & Lightweight</h3>
+              <p class="detail__info">
+                Brakes with total stopping power the second you make contact.
+                The removable battery has up to 70km battery autonomy and weighs
+                only 2.4 kg. Lights integrated into the frame give you always-on
+                visibility day and night.
+              </p>
+            </article>
+          </div>
+          <a
+            href="#"
+            class="button button--explore"
+          >
+            Explore
+          </a>
+        </section>
+        <section
+          class="contact"
+          id="contacts"
+        >
+          <h2 class="contact__title">Contact us</h2>
+          <div class="contact__wrapper">
+            <form
+              action="#"
+              class="contact__form"
+              onsubmit="this.reset(); return false;"
+            >
+              <label>
+                <input
+                  type="text"
+                  class="contact__form-input"
+                  placeholder="Name"
+                  name="name"
+                  required
+                />
+              </label>
+
+              <label>
+                <input
+                  type="email"
+                  class="contact__form-input"
+                  placeholder="Email"
+                  name="email"
+                  required
+                />
+              </label>
+
+              <label>
+                <textarea
+                  class="contact__form-input contact__form-input--message"
+                  placeholder="Message"
+                  name="message"
+                  required
+                ></textarea>
+              </label>
+              <a
+                href="#"
+                class="button button--send"
+              >
+                Send
+              </a>
+            </form>
+            <div class="contact__info">
+              <div class="contact__item">
+                <p class="contact__label">Phone</p>
+                <a
+                  href="tel:+1234555555555"
+                  class="contact__value"
+                >
+                  +1 234 5555-55-55
+                </a>
+              </div>
+              <div class="contact__item">
+                <p class="contact__label">Email</p>
+                <a
+                  href="mailto:hello@miami.com"
+                  class="contact__value"
+                >
+                  hello@miami.com
+                </a>
+              </div>
+              <div class="contact__item">
+                <p class="contact__label">Address</p>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=400+first+ave+suite+700+Minneapolis+MN+55401"
+                  class="contact__value"
+                  target="_blank"
+                >
+                  400 first ave.
+                  <br />
+                  suite 700
+                  <br />
+                  Minneapolis, MN 55401
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer__img"></div>
+  </footer>
+</html>
